@@ -1,0 +1,51 @@
+/* Sky Contracting â€” App styles (fully offline) */
+/* ---- block 1 ---- */
+@font-face {
+      font-family: 'Noto Arabic';
+      src: url('../assets/NotoSansArabic-Regular.ttf') format('truetype');
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Noto Arabic';
+      src: url('../assets/NotoSansArabic-Bold.ttf') format('truetype');
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+/* ---- block 2 ---- */
+body {
+      font-family: 'Noto Arabic', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+      background-color: #f1f5f9;
+    }
+    
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Mobile-safe export/filter toolbars */
+    #tab-panel-matrix > .no-print, #tab-panel-entitlements > .no-print {
+      min-width: 0;
+      overflow: hidden;
+    }
+    #tab-panel-matrix > .no-print > *, #tab-panel-entitlements > .no-print > * {
+      min-width: 0;
+    }
+    #tab-panel-matrix #siteFilter, #tab-panel-entitlements #entitlementSiteFilter {
+      width: min(100%, 190px);
+      max-width: 100%;
+    }
+    #tab-panel-entitlements .entitlement-helper-text {
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+    @media (max-width: 640px) {
+      #tab-panel-matrix > .no-print,¶»§q«^
